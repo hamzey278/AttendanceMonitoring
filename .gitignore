@@ -1,0 +1,19 @@
+# Build folders
+[Bb]in/
+[Oo]bj/
+[Ll]ogs/
+TestResults/
+
+# IDE and OS files
+.vs/
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# User configuration files
+appsettings.json.user
+appsettings.Development.json

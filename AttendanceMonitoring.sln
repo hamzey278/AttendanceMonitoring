@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AttendanceMonitoring", "AttendanceMonitoring\AttendanceMonitoring.csproj", "{305B7C46-E2BC-4BC4-92E6-83A6D5EB59EA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AttendanceMonitoring.Tests", "AttendanceMonitoring.Tests\AttendanceMonitoring.Tests.csproj", "{091E6DFE-906E-481E-A785-D9861B1740BB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{305B7C46-E2BC-4BC4-92E6-83A6D5EB59EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{305B7C46-E2BC-4BC4-92E6-83A6D5EB59EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{305B7C46-E2BC-4BC4-92E6-83A6D5EB59EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{305B7C46-E2BC-4BC4-92E6-83A6D5EB59EA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{091E6DFE-906E-481E-A785-D9861B1740BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{091E6DFE-906E-481E-A785-D9861B1740BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{091E6DFE-906E-481E-A785-D9861B1740BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{091E6DFE-906E-481E-A785-D9861B1740BB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
